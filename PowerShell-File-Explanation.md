@@ -59,6 +59,20 @@ if ($fullscreen) {
 }
 ```
 - **$fullscreen**: A boolean variable to control full-screen playback.
+ - examples:
+
+**$fullscreen = $true:**
+
+<p align="left">
+    <img src="https://github.com/KraoESPfan1n/Loading-Screen-Bloxstrap/blob/main/images/fullscreen.gif" width="640" height="360">
+</p>
+
+**$fullscreen = $false:**
+
+<p align="left">
+    <img src="https://github.com/KraoESPfan1n/Loading-Screen-Bloxstrap/blob/main/images/no-fullscreen.gif" width="640" height="360">
+</p>
+
 - **$vlcArgs**: Constructs the argument string for VLC based on the value of `$fullscreen`.
 
 ### Check if Roblox is Running
