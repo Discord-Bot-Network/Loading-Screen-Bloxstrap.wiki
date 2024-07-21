@@ -44,9 +44,11 @@ $hwnd = [User32]::GetForegroundWindow()
 ```
 - **$hwnd**: Stores the handle to the current PowerShell window.
 - **ShowWindow($hwnd, 6)**: Minimizes the current PowerShell window using the handle:
+
 <p align="left">
     <img src="https://github.com/KraoESPfan1n/Loading-Screen-Bloxstrap/blob/main/images/0721.gif" width="640" height="360">
 </p>
+
 ### Configure Full-Screen Playback
 ```powershell
 $fullscreen = $true
